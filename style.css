@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #007aa7a5, #792ebb8c);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+.registration-card {
+    background: #ffffff;
+    padding: 40px 35px;
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(24, 49, 78, 0.12);
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom:2px;
+}
+
+.logo img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.logo-text {
+    text-align: left;
+}
+
+.logo h1 {
+    color: #183b60;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.logo p {
+    color: #7892ae;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-top: 4px;
+    font-weight: 600;
+}
+
+
+.welcome {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.welcome h2 {
+    color: #1b2e45;
+    font-size: 25px;
+    margin-bottom: 30px;
+    word-spacing: 4px;
+}
+
+.welcome p {
+    color: #526579;
+    font-size: 18px;
+}
+
+.input-group {
+    margin-bottom: 21px;
+}
+
+.input-group label {
+    display: block;
+    color: #263b52;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #dce4ed;
+    border-radius: 9px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #285b8e;
+    box-shadow: 0 0 0 3px rgba(40, 91, 142, 0.1);
+}
+
+.input-group input::placeholder {
+    color: #a5b1bd;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #183b60;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #285b8e;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 15px rgba(24, 59, 96, 0.2);
+}
+
+.footer {
+    text-align: center;
+    margin-top: 28px;
+    color: #8998a8;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 480px) {
+    .registration-card {
+        padding: 32px 23px;
+    }
+    .welcome h2 {
+        font-size: 22px;
+    }
+
+    .logo img {
+        width: 75px;
+        height: 100px;
+    }
+}
